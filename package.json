@@ -1,0 +1,24 @@
+{
+  "name": "shopimagebuilder",
+  "version": "1.0.0",
+  "description": "Convert simple product photos into studio-quality commercial images using OpenRouter and GPT Image 2",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.1"
+  },
+  "keywords": [
+    "product-photography",
+    "image-generation",
+    "openrouter",
+    "e-commerce"
+  ],
+  "license": "MIT"
+}
